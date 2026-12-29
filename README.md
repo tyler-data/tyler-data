@@ -34,19 +34,6 @@ I turn messy, multi-million-row data into pipelines, dashboards, and decisions p
 - **[Site](https://github.com/tyler-data/Site)** — my personal brand site on GitHub Pages, with a password-gated AI resume assistant (Cloudflare Worker + OpenRouter) that answers questions about my experience.
 - **[zest](https://github.com/tyler-data/zest)** — Spotify, the old-fashioned way: a retro P2P-style Spotify desktop client for Linux, written in Rust.
 
-## Career snapshot
-
-| Company | Role | Type |
-| --- | --- | --- |
-| Omnicom Media Group (OMD) | Manager, Data Operations | Full-Time |
-| Kona Labs | Principal Consultant | Self-Employed |
-| Datana | Senior Data Engineer | Contract |
-| First American Title | Senior Business Systems Analyst | Full-Time |
-| Solvenna | Senior Consultant | Full-Time |
-| Henry Schein | Data Analyst | Full-Time |
-
-Earlier: real estate data & operations at RE/MAX Sparrow Realty and Bespoke Real Estate. BS in Business Administration (Economics), St. Joseph's College.
-
 ## Activity
 
 ![Tyler's GitHub contribution chart](https://ghchart.rshah.org/84cc16/tyler-data)
