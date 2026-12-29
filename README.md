@@ -34,9 +34,9 @@ I turn messy, multi-million-row data into pipelines, dashboards, and decisions p
 - **[Site](https://github.com/tyler-data/Site)** — my personal brand site on GitHub Pages, with a password-gated AI resume assistant (Cloudflare Worker + OpenRouter) that answers questions about my experience.
 - **[zest](https://github.com/tyler-data/zest)** — Spotify, the old-fashioned way: a retro P2P-style Spotify desktop client for Linux, written in Rust.
 
-## Activity
+## Code mix
 
-![Tyler's GitHub contribution chart](https://ghchart.rshah.org/84cc16/tyler-data)
+![Share of code by language across Tyler's public repos](chart-lang.png)
 
 ## Off the clock
 
