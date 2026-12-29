@@ -36,7 +36,7 @@ I turn messy, multi-million-row data into pipelines, dashboards, and decisions p
 
 ## Code mix
 
-![Share of code by language across Tyler's public repos](chart-lang.png)
+![Share of code by language across Tyler's public repos, HTML excluded](chart-lang.png)
 
 ## Off the clock
 
