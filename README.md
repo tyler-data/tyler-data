@@ -1,5 +1,7 @@
 # Tyler Rogers
 
+**Manager, Data Operations @ Omnicom Media Group (OMD)** — New York City
+
 I turn messy, multi-million-row data into pipelines, dashboards, and decisions people actually use — and lately, into AI agents that do real work.
 
 [![Website](https://img.shields.io/badge/Website-tyler--data.github.io-111111?style=flat&logo=githubpages&logoColor=white)](https://tyler-data.github.io/Site/)
@@ -45,10 +47,9 @@ I turn messy, multi-million-row data into pipelines, dashboards, and decisions p
 
 Earlier: real estate data & operations at RE/MAX Sparrow Realty and Bespoke Real Estate. BS in Business Administration (Economics), St. Joseph's College.
 
-## GitHub stats
+## Activity
 
-![Tyler's GitHub stats](https://github-readme-stats.vercel.app/api?username=tyler-data&show_icons=true&theme=github_dark&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tyler-data&layout=compact&theme=github_dark&hide_border=true)
+![Tyler's GitHub contribution chart](https://ghchart.rshah.org/84cc16/tyler-data)
 
 ## Off the clock
 
