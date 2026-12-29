@@ -1,5 +1,7 @@
 # Tyler Rogers
 
+**Manager, Data Operations @ Omnicom Media Group (OMD)** — New York City
+
 I turn messy, multi-million-row data into pipelines, dashboards, and decisions people actually use — and lately, into AI agents that do real work.
 
 [![Website](https://img.shields.io/badge/Website-tyler--data.github.io-111111?style=flat&logo=githubpages&logoColor=white)](https://tyler-data.github.io/Site/)
@@ -31,6 +33,12 @@ I turn messy, multi-million-row data into pipelines, dashboards, and decisions p
 - **[fi-stats](https://github.com/tyler-data/fi-stats)** — a self-running data pipeline that pulls my dog Kona's Fi collar activity every 6 hours with GitHub Actions and publishes his stats: steps, sleep, walks, streaks. [See Kona's live stats →](https://tyler-data.github.io/fi-stats/)
 - **[Site](https://github.com/tyler-data/Site)** — my personal brand site on GitHub Pages, with a password-gated AI resume assistant (Cloudflare Worker + OpenRouter) that answers questions about my experience.
 - **[zest](https://github.com/tyler-data/zest)** — Spotify, the old-fashioned way: a retro P2P-style Spotify desktop client for Linux, written in Rust.
+
+## Live from Kona's collar
+
+[![Kona's live Fi collar stats](https://tyler-data.github.io/fi-stats/kona-card.svg)](https://github.com/tyler-data/fi-stats)
+
+Live data from the [fi-stats](https://github.com/tyler-data/fi-stats) pipeline — Kona's Fi Series 3+ collar, pulled every 6 hours by GitHub Actions. Activity stats only, no location, ever.
 
 ## Code mix
 
