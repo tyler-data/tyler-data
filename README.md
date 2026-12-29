@@ -1,7 +1,5 @@
 # Tyler Rogers
 
-**Manager, Data Operations @ Omnicom Media Group (OMD)** — New York City
-
 I turn messy, multi-million-row data into pipelines, dashboards, and decisions people actually use — and lately, into AI agents that do real work.
 
 [![Website](https://img.shields.io/badge/Website-tyler--data.github.io-111111?style=flat&logo=githubpages&logoColor=white)](https://tyler-data.github.io/Site/)
